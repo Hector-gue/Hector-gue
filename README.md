@@ -1,5 +1,5 @@
-## Hi there 👋
-Currently learning DS 
+## YO! 👋
+Currently studying engineering in data science
 
 <!--
 **Hector-gue/Hector-gue** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
